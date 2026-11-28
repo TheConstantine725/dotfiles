@@ -5,3 +5,5 @@
 # .config/marimo
 # .config/btop
 .config/vscode-sqltools
+
+**/herdr/session-snapshots/**
