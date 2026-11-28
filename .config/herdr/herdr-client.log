@@ -1,0 +1,43 @@
+2026-10-28T15:53:59.222487Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=22088
+2026-10-28T15:53:59.222547Z  INFO herdr::client: connecting to server path=/home/kostas/.config/herdr/herdr-client.sock
+2026-10-28T15:53:59.443553Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-10-28T15:57:15.349519Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=22088
+2026-10-28T15:58:44.987992Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=25158
+2026-10-28T15:58:44.988056Z  INFO herdr::client: connecting to server path=/home/kostas/.config/herdr/herdr-client.sock
+2026-10-28T15:58:44.994830Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-10-28T16:00:06.757434Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-28T16:06:07.250401Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-28T16:06:08.999998Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=25158
+2026-10-28T16:06:12.104748Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=27519
+2026-10-28T16:06:12.104796Z  INFO herdr::client: connecting to server path=/home/kostas/.config/herdr/herdr-client.sock
+2026-10-28T16:06:12.263438Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-10-28T16:06:22.884786Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-28T16:31:11.541291Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=27519
+2026-10-30T21:52:12.034520Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=692
+2026-10-30T21:52:12.034715Z  INFO herdr::client: connecting to server path=/home/kostas/.config/herdr/herdr-client.sock
+2026-10-30T21:52:12.286272Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-10-30T21:52:38.719238Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-30T23:10:11.822824Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=692
+2026-10-30T23:10:14.830099Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=6958
+2026-10-30T23:10:14.830126Z  INFO herdr::client: connecting to server path=/home/kostas/.config/herdr/herdr-client.sock
+2026-10-30T23:10:14.835977Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-10-30T23:24:30.006644Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-31T00:10:25.403671Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=6958
+2026-11-01T12:30:11.941295Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=973
+2026-11-01T12:30:11.941618Z  INFO herdr::client: connecting to server path=/home/kostas/.config/herdr/herdr-client.sock
+2026-11-01T12:30:12.147071Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-01T13:37:03.209090Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=973
+2026-11-04T17:57:57.035112Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1339
+2026-11-04T17:57:57.035391Z  INFO herdr::client: connecting to server path=/home/kostas/.config/herdr/herdr-client.sock
+2026-11-04T17:57:57.243357Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-04T18:05:40.291981Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-11-04T20:37:09.904969Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=1339
+2026-11-06T07:21:41.439716Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=665
+2026-11-06T07:21:41.440006Z  INFO herdr::client: connecting to server path=/home/kostas/.config/herdr/herdr-client.sock
+2026-11-06T07:21:41.670252Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-06T14:44:45.957752Z  INFO herdr::client: client terminal unavailable; detaching err=I/O error (os error 5)
+2026-11-06T14:44:45.964675Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=665
+2026-11-09T11:32:49.602663Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=964
+2026-11-09T11:32:49.602862Z  INFO herdr::client: connecting to server path=/home/kostas/.config/herdr/herdr-client.sock
+2026-11-09T11:32:49.854003Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-09T17:21:13.161641Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=964

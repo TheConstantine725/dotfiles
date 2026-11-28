@@ -104,3 +104,4 @@ alias vim='/usr/sbin/nvim'
 # Atuin Initialization
 # . "$HOME/.atuin/bin/env"
 eval "$(atuin init zsh)"
+export PATH=$PATH:/usr/local/go/bin

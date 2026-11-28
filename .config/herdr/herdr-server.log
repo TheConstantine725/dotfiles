@@ -1,0 +1,490 @@
+2026-10-28T15:53:58.655493Z  INFO herdr::api::server: api server listening path=/home/kostas/.config/herdr/herdr.sock
+2026-10-28T15:53:58.657537Z  INFO herdr::persist::io: session file is missing event="persist.restore" subsystem="persist" outcome="missing" path=/home/kostas/.config/herdr/session.json
+2026-10-28T15:53:58.657612Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-10-28T15:53:59.189075Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-28T15:53:59.190441Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=40 cols=119 scrollback_limit_bytes=10000000
+2026-10-28T15:53:59.191759Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=22111
+2026-10-28T15:53:59.192169Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w1" pane_id=1
+2026-10-28T15:53:59.192175Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-10-28T15:53:59.192179Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-10-28T15:53:59.192184Z  INFO herdr::server::headless::bootstrap: created startup workspace cwd=/home/kostas/dotfiles
+2026-10-28T15:53:59.192250Z  INFO herdr::server::headless: client protocol socket listening path=/home/kostas/.config/herdr/herdr-client.sock
+2026-10-28T15:53:59.192292Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/home/kostas/.config/herdr/herdr.sock client_socket=/home/kostas/.config/herdr/herdr-client.sock
+2026-10-28T15:53:59.192465Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=22089
+2026-10-28T15:53:59.443615Z  INFO herdr::server::headless: client connected client_id=2 cols=162 rows=55 cell_width_px=8 cell_height_px=16 surface_active=true render_encoding=SemanticFrame
+2026-10-28T15:54:04.254160Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793202844228853991-22089-0.json
+2026-10-28T15:54:04.254196Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-28T15:57:09.457249Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 0, signal: None }"
+2026-10-28T15:57:09.457451Z  INFO herdr::pane: pane session terminated pane=1 pid=22111 signal=Hangup
+2026-10-28T15:57:09.457614Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=55 cols=161 scrollback_limit_bytes=10000000
+2026-10-28T15:57:09.459077Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=23501
+2026-10-28T15:57:09.459319Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w2" pane_id=2
+2026-10-28T15:57:09.459347Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-10-28T15:57:09.459358Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-10-28T15:57:14.490639Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-28T15:57:15.348249Z  INFO herdr::server::headless: client detached client_id=2
+2026-10-28T15:58:18.111366Z  INFO herdr::server::headless::lifecycle: server shutdown initiated reason=server.stop request from pid 24577 (herdr), parent pid 688 (zsh)
+2026-10-28T15:58:18.161505Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-10-28T15:58:18.177625Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-28T15:58:18.177666Z  INFO herdr::server::headless: headless server exiting
+2026-10-28T15:58:18.178864Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 1, signal: None }"
+2026-10-28T15:58:18.179049Z  INFO herdr::pane: pane session terminated pane=2 pid=23501 signal=Hangup
+2026-10-28T15:58:18.180659Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=22089
+2026-10-28T15:58:44.437376Z  INFO herdr::api::server: api server listening path=/home/kostas/.config/herdr/herdr.sock
+2026-10-28T15:58:44.440183Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-10-28T15:58:44.441299Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=25177
+2026-10-28T15:58:44.441626Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=1
+2026-10-28T15:58:44.441664Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-10-28T15:58:44.966458Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-28T15:58:44.967239Z  INFO herdr::server::headless::bootstrap: restored session already has workspaces; ignoring startup cwd cwd=/home/kostas
+2026-10-28T15:58:44.967381Z  INFO herdr::server::headless: client protocol socket listening path=/home/kostas/.config/herdr/herdr-client.sock
+2026-10-28T15:58:44.967430Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/home/kostas/.config/herdr/herdr.sock client_socket=/home/kostas/.config/herdr/herdr-client.sock
+2026-10-28T15:58:44.967616Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=25159
+2026-10-28T15:58:44.994878Z  INFO herdr::server::headless: client connected client_id=2 cols=162 rows=55 cell_width_px=8 cell_height_px=16 surface_active=true render_encoding=SemanticFrame
+2026-10-28T16:00:08.293155Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=55 cols=161 scrollback_limit_bytes=10000000
+2026-10-28T16:00:08.294729Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=25438
+2026-10-28T16:00:08.295046Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w3" pane_id=2
+2026-10-28T16:00:08.295074Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w3"
+2026-10-28T16:00:08.295086Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-10-28T16:00:13.322780Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=2
+2026-10-28T16:00:16.232087Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-10-28T16:00:21.267264Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=2
+2026-10-28T16:00:26.076138Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=55 cols=161 scrollback_limit_bytes=10000000
+2026-10-28T16:00:26.077607Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=25700
+2026-10-28T16:00:26.077906Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t2"
+2026-10-28T16:00:26.077947Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t2"
+2026-10-28T16:00:29.852218Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-10-28T16:00:29.852291Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-10-28T16:00:30.917429Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t2"
+2026-10-28T16:00:30.917504Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t2"
+2026-10-28T16:00:33.112528Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-10-28T16:00:33.112595Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-10-28T16:00:34.680243Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t2"
+2026-10-28T16:00:34.680305Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t2"
+2026-10-28T16:00:39.717214Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=2
+2026-10-28T16:05:32.418729Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-10-28T16:05:32.448860Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-10-28T16:05:37.485713Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=2
+2026-10-28T16:05:59.962424Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=55 cols=161 scrollback_limit_bytes=10000000
+2026-10-28T16:05:59.963888Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=27346
+2026-10-28T16:05:59.964239Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w4" pane_id=4
+2026-10-28T16:05:59.964270Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w4"
+2026-10-28T16:05:59.964282Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t1"
+2026-10-28T16:06:04.992370Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=3
+2026-10-28T16:06:08.998772Z  INFO herdr::server::headless: client detached client_id=2
+2026-10-28T16:06:12.263462Z  INFO herdr::server::headless: client connected client_id=4 cols=162 rows=55 cell_width_px=8 cell_height_px=16 surface_active=true render_encoding=SemanticFrame
+2026-10-28T16:06:27.975508Z  INFO herdr::logging: workspace closed event="workspace.close" subsystem="workspace" outcome="ok" workspace_id="w4"
+2026-10-28T16:06:27.976730Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=4 status="ExitStatus { code: 1, signal: None }"
+2026-10-28T16:06:27.977088Z  INFO herdr::pane: pane session terminated pane=4 pid=27346 signal=Hangup
+2026-10-28T16:06:27.977377Z  WARN herdr::app::actions: PaneDied for unknown pane pane=4
+2026-10-28T16:06:33.008219Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=2
+2026-10-28T16:06:39.560303Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-10-28T16:06:41.196473Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t2"
+2026-10-28T16:06:41.196608Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t2"
+2026-10-28T16:06:46.234537Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=2
+2026-10-28T16:06:48.505078Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=5 rows=55 cols=161 scrollback_limit_bytes=10000000
+2026-10-28T16:06:48.506539Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=5 pid=27607
+2026-10-28T16:06:48.506792Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t3"
+2026-10-28T16:06:48.506820Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t3"
+2026-10-28T16:06:49.968070Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-10-28T16:06:49.968150Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-10-28T16:06:51.387438Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t3"
+2026-10-28T16:06:51.387513Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t3"
+2026-10-28T16:06:52.807670Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-10-28T16:06:52.807735Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-10-28T16:06:57.845074Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=2
+2026-10-28T16:28:44.895352Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-28T16:29:05.701148Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t2"
+2026-10-28T16:29:05.701203Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t2"
+2026-10-28T16:29:10.739279Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793204950713313156-25159-0.json
+2026-10-28T16:29:10.765399Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=2
+2026-10-28T16:30:41.951448Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t3"
+2026-10-28T16:30:41.961059Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t3"
+2026-10-28T16:30:46.989197Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=2
+2026-10-28T16:31:04.547606Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=5 status="ExitStatus { code: 0, signal: None }"
+2026-10-28T16:31:04.547763Z  INFO herdr::pane: pane session terminated pane=5 pid=27607 signal=Hangup
+2026-10-28T16:31:05.325017Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 0, signal: None }"
+2026-10-28T16:31:05.325168Z  INFO herdr::pane: pane session terminated pane=3 pid=25700 signal=Hangup
+2026-10-28T16:31:06.180763Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 0, signal: None }"
+2026-10-28T16:31:06.181013Z  INFO herdr::pane: pane session terminated pane=2 pid=25438 signal=Hangup
+2026-10-28T16:31:11.216692Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-28T16:31:11.540024Z  INFO herdr::server::headless: client detached client_id=4
+2026-10-28T16:58:44.830605Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-28T18:12:03.586670Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-28T18:42:03.524997Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-28T19:19:19.649543Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-28T19:49:19.546235Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-28T20:19:19.458889Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-28T20:49:19.370000Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-28T21:19:19.276527Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-28T21:49:19.200675Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-28T22:19:19.116064Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-28T22:49:20.493708Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-28T23:19:20.401639Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-28T23:49:20.336731Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-28T23:52:57.611508Z  INFO herdr::platform::linux::shutdown: host shutdown requested; preserving session before pane termination
+2026-10-28T23:52:57.611781Z  INFO herdr::server::headless::lifecycle: server shutdown initiated reason=host shutdown
+2026-10-28T23:52:57.662515Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-10-28T23:52:57.678997Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793231577667619686-25159-0.json
+2026-10-28T23:52:57.686292Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-28T23:52:57.686406Z  INFO herdr::server::headless: headless server exiting
+2026-10-28T23:52:57.725292Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 1, signal: None }"
+2026-10-28T23:52:57.732108Z  INFO herdr::pane: pane session terminated pane=1 pid=25177 signal=Hangup
+2026-10-28T23:52:57.740044Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=25159
+2026-10-30T21:52:11.380374Z  INFO herdr::api::server: api server listening path=/home/kostas/.config/herdr/herdr.sock
+2026-10-30T21:52:11.395360Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-10-30T21:52:11.403705Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=711
+2026-10-30T21:52:11.404973Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=1
+2026-10-30T21:52:11.405282Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-10-30T21:52:12.001273Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-30T21:52:12.003748Z  INFO herdr::server::headless::bootstrap: restored session already has workspaces; ignoring startup cwd cwd=/home/kostas
+2026-10-30T21:52:12.004254Z  INFO herdr::server::headless: client protocol socket listening path=/home/kostas/.config/herdr/herdr-client.sock
+2026-10-30T21:52:12.004303Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/home/kostas/.config/herdr/herdr.sock client_socket=/home/kostas/.config/herdr/herdr-client.sock
+2026-10-30T21:52:12.033022Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=693
+2026-10-30T21:52:12.286291Z  INFO herdr::server::headless: client connected client_id=2 cols=94 rows=29 cell_width_px=8 cell_height_px=16 surface_active=true render_encoding=SemanticFrame
+2026-10-30T21:52:28.369941Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=50 cols=161 scrollback_limit_bytes=10000000
+2026-10-30T21:52:28.372205Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=1124
+2026-10-30T21:52:28.372472Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-10-30T21:52:28.372485Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-10-30T21:52:33.448223Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793397153442728007-693-0.json
+2026-10-30T21:52:33.448264Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-30T21:52:40.179655Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-10-30T21:52:40.179958Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-10-30T21:52:45.212834Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-30T21:52:47.374328Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-10-30T21:52:52.403089Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-30T22:20:01.596513Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=50 cols=161 scrollback_limit_bytes=10000000
+2026-10-30T22:20:01.598261Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=3157
+2026-10-30T22:20:01.598679Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t3"
+2026-10-30T22:20:01.598693Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t3"
+2026-10-30T22:20:06.627710Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793398806599581286-693-0.json
+2026-10-30T22:20:06.653445Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-30T22:22:11.916051Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-30T22:52:11.828257Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-30T23:07:24.998464Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-10-30T23:07:24.998522Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-10-30T23:07:30.026903Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793401650000473875-693-0.json
+2026-10-30T23:07:30.052586Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-30T23:10:01.942988Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t3"
+2026-10-30T23:10:01.943065Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t3"
+2026-10-30T23:10:06.972732Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-30T23:10:11.821197Z  INFO herdr::server::headless: client detached client_id=2
+2026-10-30T23:10:14.835988Z  INFO herdr::server::headless: client connected client_id=4 cols=162 rows=50 cell_width_px=8 cell_height_px=16 surface_active=true render_encoding=SemanticFrame
+2026-10-30T23:10:17.015508Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 0, signal: None }"
+2026-10-30T23:10:17.015696Z  INFO herdr::pane: pane session terminated pane=3 pid=3157 signal=Hangup
+2026-10-30T23:10:22.049984Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-30T23:12:40.986495Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-10-30T23:12:40.986587Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-10-30T23:12:46.015732Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-30T23:15:43.076666Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-10-30T23:15:43.076753Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-10-30T23:15:45.116637Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-10-30T23:15:45.116682Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-10-30T23:15:48.655872Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-10-30T23:15:52.902846Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-10-30T23:15:57.941290Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-30T23:22:11.752757Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-30T23:23:57.406098Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-10-30T23:23:57.406439Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-10-30T23:23:59.602032Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-10-30T23:23:59.602096Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-10-30T23:24:04.612458Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793402644607039972-693-0.json
+2026-10-30T23:24:04.617596Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-30T23:52:11.667091Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-10-31T00:10:01.145967Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-10-31T00:10:01.146947Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-10-31T00:10:06.174124Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793405406169042949-693-0.json
+2026-10-31T00:10:06.174159Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-31T00:10:20.888389Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 0, signal: None }"
+2026-10-31T00:10:20.889629Z  INFO herdr::pane: pane session terminated pane=2 pid=1124 signal=Hangup
+2026-10-31T00:10:22.058808Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 0, signal: None }"
+2026-10-31T00:10:22.059039Z  INFO herdr::pane: pane session terminated pane=1 pid=711 signal=Hangup
+2026-10-31T00:10:22.059558Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=50 cols=183 scrollback_limit_bytes=10000000
+2026-10-31T00:10:22.062073Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=16426
+2026-10-31T00:10:22.062341Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w3" pane_id=4
+2026-10-31T00:10:22.062355Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w3"
+2026-10-31T00:10:22.062360Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-10-31T00:10:23.547747Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=4 status="ExitStatus { code: 0, signal: None }"
+2026-10-31T00:10:23.547923Z  INFO herdr::pane: pane session terminated pane=4 pid=16426 signal=Hangup
+2026-10-31T00:10:23.548039Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=5 rows=50 cols=183 scrollback_limit_bytes=10000000
+2026-10-31T00:10:23.549646Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=5 pid=16516
+2026-10-31T00:10:23.549948Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w4" pane_id=5
+2026-10-31T00:10:23.549959Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w4"
+2026-10-31T00:10:23.549965Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t1"
+2026-10-31T00:10:25.399365Z  INFO herdr::server::headless: client detached client_id=4
+2026-10-31T00:10:28.582041Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-31T00:11:25.063044Z  INFO herdr::platform::linux::shutdown: host shutdown requested; preserving session before pane termination
+2026-10-31T00:11:25.063657Z  INFO herdr::server::headless::lifecycle: server shutdown initiated reason=host shutdown
+2026-10-31T00:11:25.113783Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-10-31T00:11:25.120891Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-10-31T00:11:25.120915Z  INFO herdr::server::headless: headless server exiting
+2026-10-31T00:11:25.125569Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=5 status="ExitStatus { code: 1, signal: None }"
+2026-10-31T00:11:25.143383Z  INFO herdr::pane: pane session terminated pane=5 pid=16516 signal=Hangup
+2026-10-31T00:11:25.146013Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=693
+2026-11-01T12:30:11.244086Z  INFO herdr::api::server: api server listening path=/home/kostas/.config/herdr/herdr.sock
+2026-11-01T12:30:11.257225Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-01T12:30:11.265022Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=992
+2026-11-01T12:30:11.284139Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=1
+2026-11-01T12:30:11.284416Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-11-01T12:30:11.890007Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T12:30:11.891694Z  INFO herdr::server::headless::bootstrap: restored session already has workspaces; ignoring startup cwd cwd=/home/kostas
+2026-11-01T12:30:11.892134Z  INFO herdr::server::headless: client protocol socket listening path=/home/kostas/.config/herdr/herdr-client.sock
+2026-11-01T12:30:11.892182Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/home/kostas/.config/herdr/herdr.sock client_socket=/home/kostas/.config/herdr/herdr-client.sock
+2026-11-01T12:30:11.893100Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=974
+2026-11-01T12:30:12.147107Z  INFO herdr::server::headless: client connected client_id=2 cols=116 rows=29 cell_width_px=8 cell_height_px=16 surface_active=true render_encoding=SemanticFrame
+2026-11-01T13:00:11.822407Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T13:04:37.493733Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t1"
+2026-11-01T13:04:37.666127Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t1"
+2026-11-01T13:04:39.453766Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t1"
+2026-11-01T13:04:44.490658Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793538284456311435-974-0.json
+2026-11-01T13:04:44.496415Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-01T13:04:45.421692Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t1"
+2026-11-01T13:04:50.448659Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-01T13:04:51.962481Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=55 cols=161 scrollback_limit_bytes=10000000
+2026-11-01T13:04:51.964323Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=3683
+2026-11-01T13:04:51.964615Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t2"
+2026-11-01T13:04:51.964624Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t2"
+2026-11-01T13:04:57.002585Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-01T13:30:11.756730Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T13:36:58.854861Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 0, signal: None }"
+2026-11-01T13:36:58.855060Z  INFO herdr::pane: pane session terminated pane=2 pid=3683 signal=Hangup
+2026-11-01T13:36:59.989308Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 0, signal: None }"
+2026-11-01T13:36:59.989471Z  INFO herdr::pane: pane session terminated pane=1 pid=992 signal=Hangup
+2026-11-01T13:36:59.989607Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=55 cols=161 scrollback_limit_bytes=10000000
+2026-11-01T13:36:59.991305Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=5267
+2026-11-01T13:36:59.991577Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w5" pane_id=3
+2026-11-01T13:36:59.991589Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w5"
+2026-11-01T13:36:59.991595Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t1"
+2026-11-01T13:37:03.199243Z  INFO herdr::server::headless: client detached client_id=2
+2026-11-01T13:37:05.045698Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793540224998143106-974-0.json
+2026-11-01T13:37:05.054000Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-01T14:00:11.690905Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T14:30:11.612418Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T15:00:11.527704Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T15:30:11.446652Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T16:00:11.377527Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T17:13:35.192739Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T17:43:35.100436Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T19:13:26.490521Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T19:43:26.409669Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T20:13:26.318630Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T20:43:26.221355Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T21:13:26.114807Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T21:43:26.024103Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T22:13:25.918435Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T22:43:25.824170Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T23:13:25.733125Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-01T23:25:54.222083Z  INFO herdr::platform::linux::shutdown: host shutdown requested; preserving session before pane termination
+2026-11-01T23:25:54.222328Z  INFO herdr::server::headless::lifecycle: server shutdown initiated reason=host shutdown
+2026-11-01T23:25:54.272963Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-11-01T23:25:54.285344Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793575554278109635-974-0.json
+2026-11-01T23:25:54.292760Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-01T23:25:54.292864Z  INFO herdr::server::headless: headless server exiting
+2026-11-01T23:25:54.305356Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 1, signal: None }"
+2026-11-01T23:25:54.322125Z  INFO herdr::pane: pane session terminated pane=3 pid=5267 signal=Hangup
+2026-11-01T23:25:54.332265Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=974
+2026-11-04T17:57:56.375497Z  INFO herdr::api::server: api server listening path=/home/kostas/.config/herdr/herdr.sock
+2026-11-04T17:57:56.387557Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-04T17:57:56.394283Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=1358
+2026-11-04T17:57:56.414747Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=1
+2026-11-04T17:57:56.415047Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-11-04T17:57:56.987943Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-04T17:57:56.989407Z  INFO herdr::server::headless::bootstrap: restored session already has workspaces; ignoring startup cwd cwd=/home/kostas/projects/clickhouse-tutorial
+2026-11-04T17:57:56.989822Z  INFO herdr::server::headless: client protocol socket listening path=/home/kostas/.config/herdr/herdr-client.sock
+2026-11-04T17:57:56.989915Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/home/kostas/.config/herdr/herdr.sock client_socket=/home/kostas/.config/herdr/herdr-client.sock
+2026-11-04T17:57:56.990801Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=1340
+2026-11-04T17:57:57.243381Z  INFO herdr::server::headless: client connected client_id=2 cols=94 rows=29 cell_width_px=8 cell_height_px=16 surface_active=true render_encoding=SemanticFrame
+2026-11-04T17:58:12.481938Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=50 cols=161 scrollback_limit_bytes=10000000
+2026-11-04T17:58:12.483414Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=1764
+2026-11-04T17:58:12.483662Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t2"
+2026-11-04T17:58:12.483673Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t2"
+2026-11-04T17:58:17.560644Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793815097554872316-1340-0.json
+2026-11-04T17:58:17.560690Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-04T17:58:18.557057Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t1"
+2026-11-04T17:58:18.557104Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t1"
+2026-11-04T17:58:23.584125Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-04T18:00:52.585724Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t2"
+2026-11-04T18:00:52.585777Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t2"
+2026-11-04T18:00:57.612851Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-04T18:05:42.125283Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t1"
+2026-11-04T18:05:42.127688Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t1"
+2026-11-04T18:05:47.158350Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-04T18:05:50.511129Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t1"
+2026-11-04T18:05:55.526822Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-04T18:27:56.912233Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-04T18:56:59.214160Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t2"
+2026-11-04T18:56:59.215941Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t2"
+2026-11-04T18:57:00.504524Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t1"
+2026-11-04T18:57:00.504573Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t1"
+2026-11-04T18:57:05.543168Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793818625516654178-1340-0.json
+2026-11-04T18:57:05.568912Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-04T18:57:56.787377Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-04T19:00:39.950729Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t2"
+2026-11-04T19:00:39.950781Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t2"
+2026-11-04T19:00:44.989481Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-04T19:00:47.245740Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t1"
+2026-11-04T19:00:47.245794Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t1"
+2026-11-04T19:00:52.276789Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-04T19:27:56.701771Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-04T19:57:56.617773Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-04T20:27:56.536698Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-04T20:36:29.089558Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t2"
+2026-11-04T20:36:29.089614Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t2"
+2026-11-04T20:36:30.486491Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t1"
+2026-11-04T20:36:30.486539Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t1"
+2026-11-04T20:36:31.411470Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t2"
+2026-11-04T20:36:31.411525Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t2"
+2026-11-04T20:36:36.446511Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793824596441388032-1340-0.json
+2026-11-04T20:36:36.446554Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-04T20:37:07.014909Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 0, signal: None }"
+2026-11-04T20:37:07.016131Z  INFO herdr::pane: pane session terminated pane=2 pid=1764 signal=Hangup
+2026-11-04T20:37:08.111752Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 0, signal: None }"
+2026-11-04T20:37:08.111967Z  INFO herdr::pane: pane session terminated pane=1 pid=1358 signal=Hangup
+2026-11-04T20:37:08.112316Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=55 cols=183 scrollback_limit_bytes=10000000
+2026-11-04T20:37:08.137458Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=14764
+2026-11-04T20:37:08.157329Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w6" pane_id=3
+2026-11-04T20:37:08.157345Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w6"
+2026-11-04T20:37:08.157352Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-11-04T20:37:09.904395Z  INFO herdr::server::headless: client detached client_id=2
+2026-11-04T20:37:13.192700Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-04T20:57:56.466537Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-04T21:27:56.378455Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-04T21:57:56.293975Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-04T22:27:56.214152Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-04T22:57:56.118388Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-04T23:09:39.051129Z  INFO herdr::platform::linux::shutdown: host shutdown requested; preserving session before pane termination
+2026-11-04T23:09:39.051325Z  INFO herdr::server::headless::lifecycle: server shutdown initiated reason=host shutdown
+2026-11-04T23:09:39.101973Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-11-04T23:09:39.114220Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793833779106849389-1340-0.json
+2026-11-04T23:09:39.123243Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-04T23:09:39.123373Z  INFO herdr::server::headless: headless server exiting
+2026-11-04T23:09:39.136084Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 1, signal: None }"
+2026-11-04T23:09:39.153080Z  INFO herdr::pane: pane session terminated pane=3 pid=14764 signal=Hangup
+2026-11-04T23:09:39.214263Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=1340
+2026-11-06T07:21:40.833276Z  INFO herdr::api::server: api server listening path=/home/kostas/.config/herdr/herdr.sock
+2026-11-06T07:21:40.845806Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-06T07:21:40.852566Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=684
+2026-11-06T07:21:40.853532Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=1
+2026-11-06T07:21:40.853866Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-11-06T07:21:41.413637Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-06T07:21:41.415251Z  INFO herdr::server::headless::bootstrap: restored session already has workspaces; ignoring startup cwd cwd=/home/kostas
+2026-11-06T07:21:41.415734Z  INFO herdr::server::headless: client protocol socket listening path=/home/kostas/.config/herdr/herdr-client.sock
+2026-11-06T07:21:41.415790Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/home/kostas/.config/herdr/herdr.sock client_socket=/home/kostas/.config/herdr/herdr-client.sock
+2026-11-06T07:21:41.416554Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=666
+2026-11-06T07:21:41.670272Z  INFO herdr::server::headless: client connected client_id=2 cols=116 rows=29 cell_width_px=8 cell_height_px=16 surface_active=true render_encoding=SemanticFrame
+2026-11-06T07:31:46.203663Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=50 cols=183 scrollback_limit_bytes=10000000
+2026-11-06T07:31:46.204991Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=3074
+2026-11-06T07:31:46.205283Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-11-06T07:31:46.205293Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-11-06T07:31:47.893761Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-11-06T07:31:47.893809Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-11-06T07:31:52.929075Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793950312922905218-666-0.json
+2026-11-06T07:31:52.929130Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-06T07:34:16.963704Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-11-06T07:34:19.606702Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-11-06T07:34:19.606748Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-11-06T07:34:24.636203Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-06T07:51:41.325094Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-06T08:21:41.239910Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-06T08:51:41.174534Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-06T09:21:41.092945Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-06T09:51:41.004749Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-06T10:21:40.931565Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-06T10:51:40.843832Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-06T11:21:40.767186Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-06T11:51:40.701853Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-06T12:21:40.634613Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-06T12:30:56.148258Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-11-06T12:30:56.158201Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-11-06T12:31:01.189164Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793968261163918043-666-0.json
+2026-11-06T12:31:01.215189Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-06T12:44:28.817777Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-11-06T12:44:28.827590Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-11-06T12:44:33.863035Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-06T12:51:40.564318Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-06T13:05:55.280151Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-11-06T13:05:55.290385Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-11-06T13:06:00.335440Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793970360329421613-666-0.json
+2026-11-06T13:06:00.335501Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-06T13:14:59.093902Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-11-06T13:14:59.096935Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-11-06T13:15:04.115543Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-06T13:21:40.494726Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-06T13:39:02.675769Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-11-06T13:39:02.678224Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-11-06T13:39:07.699350Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793972347693376766-666-0.json
+2026-11-06T13:39:07.705038Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-06T13:51:40.484671Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-06T14:21:40.300090Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-06T14:44:45.959958Z  INFO herdr::server::headless: client detached client_id=2
+2026-11-06T19:01:24.378492Z  INFO herdr::platform::linux::shutdown: host shutdown requested; preserving session before pane termination
+2026-11-06T19:01:24.378673Z  INFO herdr::server::headless::lifecycle: server shutdown initiated reason=host shutdown
+2026-11-06T19:01:24.428824Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-11-06T19:01:24.439121Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001793991684433968516-666-0.json
+2026-11-06T19:01:24.445097Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-06T19:01:24.445117Z  INFO herdr::server::headless: headless server exiting
+2026-11-06T19:01:24.451538Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 1, signal: None }"
+2026-11-06T19:01:24.468681Z  INFO herdr::pane: pane session terminated pane=2 pid=3074 signal=Hangup
+2026-11-06T19:01:24.513902Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 1, signal: None }"
+2026-11-06T19:01:24.522077Z  INFO herdr::pane: pane session terminated pane=1 pid=684 signal=Hangup
+2026-11-06T19:01:24.575887Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=666
+2026-11-09T11:32:48.874821Z  INFO herdr::api::server: api server listening path=/home/kostas/.config/herdr/herdr.sock
+2026-11-09T11:32:48.886593Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-09T11:32:48.893284Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=983
+2026-11-09T11:32:48.894459Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-09T11:32:48.896839Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=986
+2026-11-09T11:32:48.897484Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=1
+2026-11-09T11:32:48.897520Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-11-09T11:32:49.511241Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T11:32:49.513011Z  INFO herdr::server::headless::bootstrap: restored session already has workspaces; ignoring startup cwd cwd=/home/kostas
+2026-11-09T11:32:49.564718Z  INFO herdr::server::headless: client protocol socket listening path=/home/kostas/.config/herdr/herdr-client.sock
+2026-11-09T11:32:49.564766Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/home/kostas/.config/herdr/herdr.sock client_socket=/home/kostas/.config/herdr/herdr-client.sock
+2026-11-09T11:32:49.565638Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=965
+2026-11-09T11:32:49.854031Z  INFO herdr::server::headless: client connected client_id=2 cols=116 rows=29 cell_width_px=8 cell_height_px=16 surface_active=true render_encoding=SemanticFrame
+2026-11-09T11:33:26.846954Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-11-09T11:33:26.847036Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t2"
+2026-11-09T11:33:31.926142Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001794224011918541999-965-0.json
+2026-11-09T11:33:31.926189Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-09T12:02:49.449796Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T12:33:23.697230Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T13:20:38.891021Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T13:50:38.813562Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T14:20:38.730927Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T14:28:51.876393Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 0, signal: None }"
+2026-11-09T14:28:51.877245Z  INFO herdr::pane: pane session terminated pane=2 pid=986 signal=Hangup
+2026-11-09T14:28:56.935084Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001794234536929478924-965-0.json
+2026-11-09T14:28:56.935371Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-09T14:50:38.668436Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T15:20:38.602329Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T15:50:38.535744Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T16:20:38.466699Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T16:50:38.404835Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T17:20:38.345232Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T17:20:51.543257Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 0, signal: None }"
+2026-11-09T17:20:51.543645Z  INFO herdr::pane: pane session terminated pane=1 pid=983 signal=Hangup
+2026-11-09T17:20:51.544653Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=50 cols=183 scrollback_limit_bytes=10000000
+2026-11-09T17:20:51.546767Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=30080
+2026-11-09T17:20:51.547001Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w7" pane_id=3
+2026-11-09T17:20:51.547011Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w7"
+2026-11-09T17:20:51.547033Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w7" tab_id="w7:t1"
+2026-11-09T17:20:56.607069Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001794244856601502230-965-0.json
+2026-11-09T17:20:56.607105Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-09T17:21:07.728931Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 0, signal: None }"
+2026-11-09T17:21:07.729077Z  INFO herdr::pane: pane session terminated pane=3 pid=30080 signal=Hangup
+2026-11-09T17:21:07.729244Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=50 cols=183 scrollback_limit_bytes=10000000
+2026-11-09T17:21:07.730646Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=30239
+2026-11-09T17:21:07.730866Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w8" pane_id=4
+2026-11-09T17:21:07.730876Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w8"
+2026-11-09T17:21:07.730881Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w8" tab_id="w8:t1"
+2026-11-09T17:21:12.752917Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-09T17:21:13.160286Z  INFO herdr::server::headless: client detached client_id=2
+2026-11-09T17:50:38.282140Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T20:38:35.296601Z  INFO herdr::platform::linux::shutdown: host shutdown requested; preserving session before pane termination
+2026-11-09T20:38:35.297270Z  INFO herdr::server::headless::lifecycle: server shutdown initiated reason=host shutdown
+2026-11-09T20:38:35.347872Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-11-09T20:38:35.366692Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json backup_path=/home/kostas/.config/herdr/session-snapshots/session-000000000000000000001794256715352543318-965-0.json
+2026-11-09T20:38:35.374546Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/kostas/.config/herdr/session.json workspaces=1
+2026-11-09T20:38:35.374694Z  INFO herdr::server::headless: headless server exiting
+2026-11-09T20:38:35.386050Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=4 status="ExitStatus { code: 1, signal: None }"
+2026-11-09T20:38:35.403057Z  INFO herdr::pane: pane session terminated pane=4 pid=30239 signal=Hangup
+2026-11-09T20:38:35.412206Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=965
